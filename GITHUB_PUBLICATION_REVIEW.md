@@ -1,6 +1,6 @@
 # GitHub publication review
 
-**Status:** Public portfolio target; local repository only, no commits or remote. The first commit still needs a curated code-first file list.
+**Status:** Published as a public, code-first repository on 12 December 2026: https://github.com/Vibe-Coder-Harsh/f1-racing-line-optimizer
 
 - **Code:** MIT license added for original code and documentation only; see LICENSE_SCOPE.md. It does not grant rights to data or other third-party material.
 - **Data source:** OpenStreetMap relation 284540, licensed under ODbL. Keep the existing attribution, provide the license link, and review share-alike requirements for distributed derived databases.
