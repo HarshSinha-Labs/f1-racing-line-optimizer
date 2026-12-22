@@ -40,3 +40,8 @@ Open `outputs/interactive_dashboard.html`. The first build needs network access 
 Barcelona retains the original OpenStreetMap study. Other outlines use [Tomislav Bacinger’s circuit dataset](https://github.com/bacinger/f1-circuits/tree/fda4a2f74728fa033c81ba8d3b628966a4a095d2) under MIT. The [2026 calendar](https://www.formula1.com/en/racing/2026) identifies the calendar venues. The Bahrain GP in Malaysia uses the Sepang outline.
 
 Each line minimizes a geometric curvature objective within a synthetic 12 m corridor with a 1.5 m margin. Results do not establish the fastest racing line or a lap-time gain. Community outlines can differ from current surveyed layouts. Quality results and source hashes are written to `data/processed/circuits/`.
+
+## Live interactive dashboard
+
+Open the [interactive dashboard](https://vibe-coder-harsh.github.io/f1-racing-line-optimizer/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+
