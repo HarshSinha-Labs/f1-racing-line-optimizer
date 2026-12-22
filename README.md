@@ -43,5 +43,6 @@ Each line minimizes a geometric curvature objective within a synthetic 12 m corr
 
 ## Live interactive dashboard
 
-Open the [interactive dashboard](https://vibe-coder-harsh.github.io/f1-racing-line-optimizer/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+Open the [interactive dashboard](https://harshsinha-labs.github.io/f1-racing-line-optimizer/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+
 

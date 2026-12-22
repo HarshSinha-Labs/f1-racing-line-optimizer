@@ -1,6 +1,6 @@
 # GitHub publication review
 
-**Status:** Published as a public, code-first repository on 12 December 2026: https://github.com/Vibe-Coder-Harsh/f1-racing-line-optimizer
+**Status:** Published as a public, code-first repository on 12 December 2026: https://github.com/HarshSinha-Labs/f1-racing-line-optimizer
 
 - **Code:** MIT license added for original code and documentation only; see LICENSE_SCOPE.md. It does not grant rights to data or other third-party material.
 - **Data source:** OpenStreetMap relation 284540, licensed under ODbL. Keep the existing attribution, provide the license link, and review share-alike requirements for distributed derived databases.
@@ -8,3 +8,4 @@
 - **Scope:** The corridor width is synthetic. The optimized line is not a real lap-time or vehicle-dynamics result.
 - **Local source cache:** `data/raw/` is excluded by `.gitignore`; the project can re-fetch the relation during a documented build.
 - **Public release boundary:** OSM-derived outputs may be redistributable with ODbL obligations; confirm share-alike and attribution details for every dataset before including processed geometry or charts.
+
